@@ -196,8 +196,8 @@ app.post("/api/calculate", (req, res) => {
 });
 
 app.listen(PORT, () => {
-  // console.log(`Calculator API running at http://localhost:${PORT}`);
-  console.log(
-    `Calculator API running at https://scientific-calculator-three-dun.vercel.app`,
-  );
+  console.log(`Calculator API running at http://localhost:${PORT}`);
+  //console.log(
+   // `Calculator API running at https://scientific-calculator-three-dun.vercel.app`,
+  //);
 });
